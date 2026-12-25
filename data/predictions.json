@@ -1,4 +1,32 @@
 {
     "date": "2026-12-25",
-    "matches": []
+    "matches": [
+
+        {
+            "fixture_id": 1545511,
+            "date": "2026-26-12T00:00:00+00:00",
+            "league": "Copa Colombia",
+            "home_team": "Santa Fe",
+            "home_logo": "https://media.api-sports.io/football/teams/1139.png",
+            "away_team": "Union Magdalena",
+            "away_logo": "https://media.api-sports.io/football/teams/1465.png",
+            "prediction_1x2": "Win or draw",
+            "short_tip": "1",
+            "percent_home": "50%",
+            "percent_draw": "50%",
+            "percent_away": "0%",
+            "prediction_gg": "NG",
+            "prediction_ou": "Under 2.5",
+            "advice": "Double chance : Santa Fe or draw",
+            "odds": {
+                "home": "1.75",
+                "draw": "3.75",
+                "away": "4.75"
+            },
+            "status": "Finished",
+            "home_goals": 2,
+            "away_goals": 0,
+            "correct_1x2": true
+        },
+    ]
 }
