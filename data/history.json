@@ -4,7 +4,7 @@
     "history_log": [
         {
             "fixture_id": 1545511,
-            "date": "2026-08-06T00:00:00+00:00",
+            "date": "2026-26-12T00:00:00+00:00",
             "league": "Copa Colombia",
             "home_team": "Santa Fe",
             "home_logo": "https://media.api-sports.io/football/teams/1139.png",
@@ -30,7 +30,7 @@
         },
         {
             "fixture_id": 1547789,
-            "date": "2026-08-06T00:00:00+00:00",
+            "date": "2026-26-12T00:00:00+00:00",
             "league": "Copa Ecuador",
             "home_team": "LDU Portoviejo",
             "home_logo": "https://media.api-sports.io/football/teams/1988.png",
@@ -56,7 +56,7 @@
         },
         {
             "fixture_id": 1548347,
-            "date": "2026-08-06T00:00:00+00:00",
+            "date": "2026-12-25T00:00:00+00:00",
             "league": "CONCACAF Central American Cup",
             "home_team": "UMECIT",
             "home_logo": "https://media.api-sports.io/football/teams/20788.png",
@@ -82,7 +82,7 @@
         },
         {
             "fixture_id": 1549108,
-            "date": "2026-08-06T00:00:00+00:00",
+            "date": "2026-12-25T00:00:00+00:00",
             "league": "CONCACAF Caribbean Club Championship",
             "home_team": "Cibao",
             "home_logo": "https://media.api-sports.io/football/teams/8004.png",
